@@ -1,7 +1,5 @@
-# 01 Task
+# Task 01
 
-This repository is the workspace for Task 01. The task brief and implementation have yet to be added.
+The workspace for Task 01. The task brief and implementation are pending.
 
-## Project status
-
-Setup is pending. Run instructions will be available when the implementation is added.
+Open `index.html` to view the project status page. It uses plain HTML and CSS and requires no build step.
